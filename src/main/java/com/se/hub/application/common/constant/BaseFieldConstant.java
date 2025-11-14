@@ -1,0 +1,12 @@
+package com.se.hub.application.common.constant;
+
+public class BaseFieldConstant {
+
+    public static final String ID ="id";
+    public static final String CREATED_DATE ="createdDate";
+    public static final String UPDATED_DATE ="updatedDate";
+    public static final String CREATED_BY ="createdBy";
+    public static final String UPDATED_BY ="updatedBy";
+    public static final String STATUS ="status";
+    public static final String IS_DELETED ="isDeleted";
+}
